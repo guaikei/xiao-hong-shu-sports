@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const FALLBACK_NAME = "xiaohongshu-sports";
+const FALLBACK_NAME = "xiao-hong-shu-sports";
 
 let cached = null;
 function skillName() {
